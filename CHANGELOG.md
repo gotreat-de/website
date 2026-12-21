@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.2](https://github.com/gotreat-de/website/compare/v0.1.1...v0.1.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** bump next from 16.4.6 to 16.5.0 in the production group ([#38](https://github.com/gotreat-de/website/issues/38)) ([1244600](https://github.com/gotreat-de/website/commit/124460094d408fcb8322357ebf062dd12d373c6d))
+* **deps:** bump next from 16.5.0 to 16.5.1 in the production group ([#43](https://github.com/gotreat-de/website/issues/43)) ([bc1fe08](https://github.com/gotreat-de/website/commit/bc1fe0805316c08c375038279f42b3700ad05fdc))
+* **deps:** bump next from 16.5.1 to 16.5.3 in the production group ([#46](https://github.com/gotreat-de/website/issues/46)) ([db4c1fa](https://github.com/gotreat-de/website/commit/db4c1fabe564eb46ab9595c2d02bd2b41c3bafbd))
+
 ## [0.1.1](https://github.com/gotreat-de/website/compare/v0.1.0...v0.1.1) (2026-12-02)
 
 
